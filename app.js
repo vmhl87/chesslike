@@ -145,10 +145,11 @@ function connect_loop(){
 	function get_players(){
 		query(
 			e => {
-				if(players.toString() != e.toString())
+				if(players.toString() != e.toString()){
 					console.log("players updated:", e);
+					players = e;
+				}
 
-				players = e;
 				setTimeout(connect_loop, 100);
 			},
 			e => {

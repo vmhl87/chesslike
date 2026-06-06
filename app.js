@@ -165,7 +165,7 @@ function windowResized(){
 	resizeCanvas(windowWidth, windowHeight);
 }
 
-let is_mobile = false, select = null;
+let is_mobile = false, select = null, confirm_end_game = false;
 
 function mousePressed(){
 	const board_size = Math.min(height, width-sidebar_size);

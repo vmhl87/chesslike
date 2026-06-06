@@ -231,10 +231,6 @@ function mouseReleased(){
 						}else if(board[y][x][1] == 1-board[Y][X][1]){ // attack
 							if(--board[y][x][2] == 0) board[y][x][1] = -1;
 
-							let count = 0;
-							for(let i=0; i<8; ++i) for(let j=0; j<8; ++j) if(board[i][j][1] == 1-board[Y][X][1]) ++count;
-							if(count == 0) setTimeout(end_game, 10000);
-
 							update_game();
 							break;
 						}
